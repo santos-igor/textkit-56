@@ -11,5 +11,9 @@ class SlugTest(unittest.TestCase):
         self.assertEqual(slugify("what's new?"), "what-s-new")
 
 
+    def test_lowercases_the_slug(self):
+        self.assertEqual(slugify("Hello World"), "hello-world")
+
+
 if __name__ == "__main__":
     unittest.main()
